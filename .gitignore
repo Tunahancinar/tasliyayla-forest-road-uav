@@ -1,0 +1,12 @@
+# Large or third-party data are not tracked
+data/clipped_5cm/
+data/raw/
+data/boundaries/
+work/
+output/
+*.tif
+*.npz
+*.npy
+*.pkl
+__pycache__/
+.DS_Store
