@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Separating forest road deterioration from survey artefacts in multi-temporal UAV monitoring: analysis code"
+authors:
+  - family-names: "Çınar"
+    given-names: "Tunahan"
+    orcid: "https://orcid.org/0000-0002-6473-0884"
+    affiliation: "Düzce University, Faculty of Forestry"
+  - family-names: "Türk"
+    given-names: "Yılmaz"
+    affiliation: "Düzce University, Faculty of Forestry"
+  - family-names: "Alkan"
+    given-names: "Ece"
+    affiliation: "Düzce University, Kaynaşlı Vocational School"
+  - family-names: "Aydın"
+    given-names: "Abdurrahim"
+    affiliation: "Düzce University, Faculty of Forestry"
+license: MIT
+date-released: "2026-12-18"
+keywords: [forest road, UAV, DEM of difference, M3C2, co-registration, uncertainty]
